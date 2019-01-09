@@ -19,3 +19,5 @@ A Path of Diablo community
 - [Installing syntax highlighting](https://github.com/KarmaNation256/pod-loot-filter/wiki/Installing-Syntax-Highlights)
 
 ## Guides
+
+- [Full Screen Borderless Window Mode](https://github.com/KarmaNation256/pod-loot-filter/wiki/Fullscreen-Borderless-Window-Mode)
