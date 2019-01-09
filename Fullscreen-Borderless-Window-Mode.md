@@ -29,7 +29,7 @@
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/glidesettings.png)
 
 # Step 4: Renderer
-- Set the values for "texture-memory" and "buffer-texture-size" within the thresholds from the query in Step 2.
+- Set the values for "texture-memory" and "buffer-texture-size" within the thresholds from the query in [Step 2](https://github.com/KarmaNation256/pod-loot-filter/wiki/Fullscreen-Borderless-Window-Mode#step-2-open-gl-info).
 - Required Parameters: "Texture for Videos"
 - Optional Parameters: "32-Bit Rendering", "Bilinear filtering", "shader-gamma", "keep desktop composition"
 
