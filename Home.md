@@ -1,3 +1,5 @@
+# Elitist Loot
+
 ## Discord Channels
 - [Path of Diablo](https://discordapp.com/invite/0cUlOSBTPbxECO4z)
 
