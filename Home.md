@@ -7,10 +7,10 @@
 - [Pure Karma](https://github.com/KarmaNation256/pod-loot-filter/blob/master/item.filter)
 
 ## Syntax Highlighting
-- [Click Here](https://dl.dropboxusercontent.com/s/gclyipuwv4bgrym/PodSyntaxClean.xml?dl=0)
+- [Pod Syntax](https://dl.dropboxusercontent.com/s/gclyipuwv4bgrym/PodSyntaxClean.xml?dl=0)
 
-## Notepad++
-- [Click Here](https://notepad-plus-plus.org/download/v7.6.2.html)
+## Advanced Text Editor
+- [Notepad++](https://notepad-plus-plus.org/download)
 
 ## Getting Started
 - [Installing pod loot filter](https://github.com/KarmaNation256/pod-loot-filter/wiki/Installing-Loot-Filter)
