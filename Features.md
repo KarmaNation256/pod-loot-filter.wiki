@@ -1,5 +1,3 @@
-# Features
-
 More pictures coming soon!™
 
 ## Runes
