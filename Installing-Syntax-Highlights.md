@@ -1,5 +1,3 @@
-# Installing Syntax Highlights
-
 ## Step 1: 
 
 - Download & install [Notepad++](https://notepad-plus-plus.org/download/v7.6.2.html)
