@@ -4,4 +4,4 @@ More pictures coming soon!™
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/runelootfilter.png)
 
 ## Charms & Jewels etc
-![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/lootfiltershow.png)
+![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/jewelscharmsetc.png)
