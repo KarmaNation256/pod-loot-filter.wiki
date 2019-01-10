@@ -1,7 +1,7 @@
 ## Step 1: 
 
 - Download & install [Notepad++](https://notepad-plus-plus.org/download/v7.6.2.html)
-- Download [Pod Syntax Highlighting](https://dl.dropboxusercontent.com/s/gclyipuwv4bgrym/PodSyntaxClean.xml?dl=0)
+- Download [Pod Syntax Highlighting](https://dl.dropboxusercontent.com/s/uk8c4v3i29x5b34/podsyntaxv1.xml?dl=0)
 
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/np%2B%2B.png)
 
