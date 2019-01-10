@@ -1,6 +1,6 @@
 ## Step 1: 
 
-- Right click [Pure Karma Filter](https://github.com/KarmaNation256/pod-loot-filter/blob/master/item.filter) and "Copy Link Address"
+- Right click [Pure Karma Filter](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/item.filter) and "Copy Link Address"
 
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/copylinkaddress.png)
 
