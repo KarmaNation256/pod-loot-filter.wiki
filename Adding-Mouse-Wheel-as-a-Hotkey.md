@@ -6,6 +6,8 @@
 - Now go in game, `Press ESC --> Options --> Configure Controls`
 - You should be able to bind mouse wheel up and down as hotkeys!
 
+_credit to Shikari3_
+
 **NOTE:** Make sure to set compatibility for BOTH .exe's
 
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/mousewheelfix.png)
