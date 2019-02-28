@@ -22,6 +22,10 @@ Every possible craftable item is included in the filter, however you may have to
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/gems.png)
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/gems2.png)
 
+## Charms
+![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/charmunid.png)
+![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/charmsidentified.png)
+
 ## Bases
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/orangebases.png)
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/grayfilter.png)
