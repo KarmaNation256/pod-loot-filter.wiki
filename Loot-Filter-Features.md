@@ -8,6 +8,7 @@ More pictures coming soon!™
 
 ## Jewlery
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/ringammy.png)
+![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/unirings.png)
 
 ## RBF
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/facet.png)
