@@ -3,11 +3,14 @@ More pictures coming soon!™
 ## Runes
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/runelootfilter.png)
 
-## Charms & Jewels etc
+## Keys, Essences, Potions, etc
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/jewelscharmsetc.png)
 
 ## Jewlery
 ![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/ringammy.png)
+
+## RBF
+![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/facet.png)
 
 ## Crafting
 Every possible craftable item is included in the filter, however you may have to uncomment something specific because they are not all active by default. Also note that the "«" symbol stands for the gem to be used in the recipe.
