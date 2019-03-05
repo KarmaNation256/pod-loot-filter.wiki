@@ -1,5 +1,6 @@
 ## Runes
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/runelootfilter.png)
+_Cham has been fixed_
 
 ## Keys, Essences, Potions, etc
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/jewelscharmsetc.png)
