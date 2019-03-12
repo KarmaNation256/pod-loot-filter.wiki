@@ -9,7 +9,7 @@
 
 ## Step 2:
 
-- Once Notepad++ is installed, open the application. Go to `"Language" --> "Define your language..."` Now once that menu is open select import, and locate the `PodSyntaxClean.xml` file
+- Once Notepad++ is installed, open the application. Go to `"Language" --> "Define your language..."` Now once that menu is open select import, and locate the `PodSyntaxv1.xml` file
 - Restart Notepad++
 
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/defineurlang.png)
