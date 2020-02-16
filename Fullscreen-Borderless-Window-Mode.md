@@ -57,5 +57,7 @@
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/Path_of_Diablo_Launcher_qOtYTnSFCj.png)
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/d2windowed.png)
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/fullscreend2.png)
+![](https://raw.githubusercontent.com/KarmaNation256/pod-loot-filter/master/images/widescreen.png)
+![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/Game_u2IRw1vSmS.jpg)
 
 
