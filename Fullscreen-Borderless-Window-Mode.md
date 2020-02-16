@@ -50,11 +50,11 @@
 
 # Step 6: Path of Diablo Launcher
 - Now that we are finished setting up Glide, you can open the Path of Diablo launcher.
-- Under "Launch Flags" you need to check mark "-w" and "-3dfx"
+- Under "Launch Flags" you need to check mark "-w" and "-3dfx" and "widescreen"
 - Launch the game, and after glide initializes press **"ALT+ENTER"** to take the window full screen.
 - Enjoy being able to go back and forth between full screen and windowed mode, and alt-tab easily to use the trade site!
 
-![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/launchflags.png)
+![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/Path_of_Diablo_Launcher_qOtYTnSFCj.png)
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/d2windowed.png)
 ![](https://github.com/KarmaNation256/pod-loot-filter/blob/master/images/fullscreend2.png)
 
